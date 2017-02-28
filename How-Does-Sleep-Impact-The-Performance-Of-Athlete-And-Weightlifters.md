@@ -22,6 +22,9 @@ In this state, the speed of execution of body processes increases especially the
 Mattresses are designed to provide uniform and deep rest to each and every part of the body. It is constructed in a way to offer maximum rest to the back that supports the .
   
 When the lower, middle, and upper regions of the back get deep rest, one feels energized and relaxed. Best foam mattresses are one of the most popular and effective types of mattresses that one should use.  
-Now the question arises “what is the best memory foam mattress”? These mattresses give you superior comfort and support by ensuring uniform alignment of the back. This helps in uninterrupted and deep sleep that leads to quick and efficient relaxation, recovery, and growth of muscles. 
+
+Now the question arises [“what is the best memory foam mattress”?](http://www.bestmattress-brand.org/10-best-mattresses-of-2016-and-10-worst-rated-beds-avoid/) These mattresses give you superior comfort and support by ensuring uniform alignment of the back. This helps in uninterrupted and deep sleep that leads to quick and efficient relaxation, recovery, and growth of muscles. 
+
 Best foam mattresses increase the flow of oxygenated blood and provide enhanced support to athletes with higher muscle mass and muscle density. 
+
 To get adequate body rest, development, and recovery post workouts, sleep is the very important need for an athlete. With high-quality sleep, your body will be able to make full use of the nutrition and exercise. Thus, getting proper sleep should be on the priority list of every athlete. 
