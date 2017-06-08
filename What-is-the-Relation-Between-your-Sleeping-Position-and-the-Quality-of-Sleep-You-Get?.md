@@ -10,9 +10,13 @@ Hence, you can get the best quality sleep with the help of such positions and en
 
 After various researches, the sleep technologists have been able to find out the root cause behind the sleeping disorders which can result into harmful diseases later on. Sleeping in a certain position can cause certain disorders. Here are few of the most common sleeping disorders caused by bad sleeping positions - 
 •	[Sleep apnea](http://www.webmd.com/sleep-disorders/sleep-apnea/sleep-apnea) - this is a sleeping disorder that occurs when the person who is sleeping enters a phase where he/she is unable to breathe for a few minutes. Sleep apnea can also cause snoring. The experts have revealed that people who sleep on their back are most likely to get affected with this disorder because their tongue will get in between the passage of air.
+
 •	Acid reflux - many people suffer from an acid reflux because of a late nigh meal or a few drinks before bed. In such cases, napping on the left side of your body is always advisable so that the acid will stay down, because the stomach will reside below the esophagus. The position of your stomach will prevent the acid from flowing upwards.
+
 •	Neck pain - when you fall asleep on your stomach, you are most likely to suffer from neck pain because of the position of your head. However, one can lie on their back using a pillow advised by their doctor to avoid any kind of aches.
+
 •	Nightmares - various researches have revealed that nightmares are most frequently observed in people who sleep on the left side. The people who sleep on the right side are more likely to get a better quality of sleep.
+
 One can [check out memoryfoammattress-guide](http://www.memoryfoammattress-guide.org/best-black-friday-deals-on-memory-foam-mattresses/), to know everything about the relationship between the sleeping positions and sleep quality. 
 
 **Why is it essential to sleep in a correct position to get the best quality of sleep?**
