@@ -8,7 +8,7 @@ The following are some fashion tips for both men and women for getting a good ni
 
 **Wear Loose Clothes**
 
-When you are going to bed, it is important not to wear tight clothes. People, who like to wear tight clothes when going out, would go to bed wearing the same type of clothes. The problem with tight clothes is that they can make breathing difficult and cause serious health issues and even skin infections. When you are going to sleep, it is good to avoid jeans, bra and undergarments, so that you feel relaxed and comfortable and are ready for a good night’s sleep.
+When you are going to bed, it is important not to wear tight clothes. People, who like to wear tight clothes when going out, would go to bed wearing the same type of clothes. The problem with tight clothes is that they can make breathing difficult and cause serious health issues and even . When you are going to sleep, it is good to avoid jeans, bra and undergarments, so that you feel relaxed and comfortable and are ready for a good night’s sleep.
   
 **Use Cotton Clothes**
 
