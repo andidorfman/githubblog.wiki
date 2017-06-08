@@ -2,7 +2,7 @@ While we have heard a billion times that technology has ruined our sleep and has
 
 If you too want to know how you can sleep faster and even end up waking more refreshed, check out the following pointers. Know which way works best for you!
 
-****Smart lights and alarms ****
+**Smart lights and alarms** 
 
 These days, you can get smart alarms equipped with sensors and even color-changing lights in which the red nightlight mode helps to stop dazzling the white light from waking you up. It can be useful when you are ready for bed or if you wake up in the middle of the night. 
 
