@@ -1,6 +1,6 @@
 You have moved into a new house and decided to design the theme for your bedroom. In this article, you will learn how to make wise decisions about your bedroom. Choosing a great mattress is crucial for a good night’s sleep. 
 
-Learn about the size of the mattress
+**Learn about the size of the mattress**
 
 Size of the mattress is a big deal. A queen-sized bed is great for small bedrooms because it will get you an illusion of more space. On the other hand, a king-sized bed will create more space for the Sunday mornings. You have to consider three things before proceeding ahead:
 •	The sleep style
@@ -10,7 +10,7 @@ You have to ensure that the mattress passes the sleep test. Many of you might no
 
 If you have chosen the right mattress, but still cannot get a good night’s sleep, may be pillow is the problem. Choosing the right pillow is also important. Most of the users prefer a plump and soft pillow. The back sleepers would enjoy firmer pillow. You have to make the right choice based on the condition.
 
-Have you signed the deal with right manufacturer?
+**Have you signed the deal with right manufacturer?**
 
 Now you have learnt about the right mattress as per the requirements. The next step is to ensure that you deal with the right manufacturer. If you end up with a poor-quality mattress, all this research might go in vain. To start with, shortlist the top 10 mattress manufacturers in your city. 
 
