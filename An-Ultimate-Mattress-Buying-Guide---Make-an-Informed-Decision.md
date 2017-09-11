@@ -6,7 +6,7 @@ Remember, you will sleep on it for a decade and so the material needs to be of h
  
 How to navigate through the stock of mattresses displayed in a showroom confidently?
 
-Start with support
+**Start with support**
 
 •	**If you want a bouncy bed**
 
@@ -22,7 +22,7 @@ Memory foam mattress is less springy. When you lay down, it does not budge or si
 
 The latex mattress is just like memory foam model in respect to firmness, but includes a little spring-back. You get to select from natural and synthetic latex. Natural latex is pricey but lasts for two decades. Dunlop latex is heavy and dense, when compared to Talalay. [Talalay](https://en.wikipedia.org/wiki/Talalay_process) latex mattress is popular because it is soft to feel.
  
-Consider your lifestyle
+**Consider your lifestyle**
 
 Besides the mattress types you will need to consider factors like body type, sleep style, negotiate with spouse and your lifestyle. It is crucial to make a good choice.
 
