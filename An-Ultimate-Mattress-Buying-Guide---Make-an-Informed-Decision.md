@@ -38,7 +38,7 @@ Back-sleepers will need something to support their mid-spine and keep it aligned
 
 Enveloping foam can give a suffocation feel to people who sleep on their stomach. On the other hand, a firm surface on top offers the best support, so consider a dense, air filled, innerspring, or latex mattress.
 
-•	If your partner is a restless sleeper
+•	**If your partner is a restless sleeper**
 
 An innerspring mattress including pocketed coils or a dual chamber air-filled or a memory foam latex mattress can be considered. These have good motion isolation aspect but can be less comfortable for a restless sleeper. In case your preferences differ then dual chambers air-filled one is good. You can opt for a separate topper, if the top surface is not comfortable.
  
