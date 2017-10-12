@@ -1,7 +1,7 @@
 A truly savvy smoker knows the importance of the best cigars and that they are available only at the reliable and reputable online stores. Internet is a great place that offers comfort and convenience to people along with exclusive prices and unique selection. So, why someone would ever consider buying cigars from traditional local cigar shops? 
 No matter whether you are a chain smoker or just smoke occasionally, you will definitely want to get the best possible deal on your favorite cigars, isn’t it? Read on to know why buying them on web can be highly beneficial for you rather than buying them from the traditional stores. Here are its awesome benefits you might have not considered yet!
-Convenient and Comfortable
 
+**Convenient and Comfortable**
 It is nearly impossible to beat the convenience of shopping cigars online. After all, you will definitely not want to make your trip to a smoke-filled and crowded store to buy it. On the other hand, you can easily order the cigars you want from the comfort of your own office, home, car, or any place wherever you have got the internet connection. You don’t have to wait in long queues and drive around the city to find lowest price cigars!
 
 **Saved money **
